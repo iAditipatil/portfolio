@@ -1,0 +1,11 @@
+
+#contact, .contact-form, .contact-form input, .contact-form textarea, .contact-form button {
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+/* If any overlay*/
+.home-legHover {
+    pointer-events: none !important;
+    z-index: 0 !important;
+}
